@@ -1,320 +1,206 @@
-markdown id="m4q8x"
-<div align="center">
+# 👋 Hey There! I am Fatima Azeemi
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:7c3aed&height=220&section=header&text=Fatima%20Azeemi&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%7C%20Computer%20Science%20Graduate&descAlignY=58&descSize=18" />
+<br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%7C+LLMs+%7C+Cloud;Building+AI+systems+that+actually+run;Exploring+the+space+between+software+and+hardware;Always+building.+Always+learning." />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&duration=4500&pause=1000&color=F7942B&center=true&vCenter=true&width=650&lines=%F0%9F%A4%96+AI+Engineer;%F0%9F%A7%A0+Artificial+Intelligence+Enthusiast;%E2%98%81%EF%B8%8F+Cloud+%26+AI+Systems;%E2%9A%99%EF%B8%8F+Exploring+Digital+Design+%26+Hardware;%F0%9F%92%BB+Computer+Science+Graduate" alt="AI Engineer, Artificial Intelligence, Cloud and AI Systems, Digital Design and Hardware, Computer Science Graduate" />
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/0xfatima">
+    <img src="https://komarev.com/ghpvc/?username=0xfatima&style=for-the-badge" />
+  </a>
+</p>
 
-<a href="https://github.com/0xfatima">
-<img src="https://komarev.com/ghpvc/?username=0xfatima&style=for-the-badge&color=7c3aed" />
-</a>
+<br />
 
-<a href="https://github.com/0xfatima?tab=followers">
-<img src="https://img.shields.io/github/followers/0xfatima?style=for-the-badge&color=312e81&labelColor=0f172a" />
-</a>
+<hr />
 
-</div>
+<br />
 
----
+## ✌ A little bit about me:
 
-## `01 // ABOUT ME`
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🎓 I am a Computer Science graduate specialized in Artificial Intelligence.
 
-```text
-Fatima Azeemi
-────────────────────────────────────────────
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤖 I enjoy building practical AI applications and exploring how intelligent systems work beyond the model itself.
 
-Computer Science Graduate
-Specialization: Artificial Intelligence
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🧠 I am particularly interested in:
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤞 Artificial Intelligence, Machine Learning & Deep Learning
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤞 LLMs, RAG & Generative AI
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤞 AI Applications & Intelligent Systems
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤞 Cloud Computing & AI Deployment
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🤞 Digital Design, Verilog & Hardware
 
-I build things at the intersection of:
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🔭 Currently exploring the intersection of AI, cloud systems and hardware.
 
-        AI  ×  Software  ×  Cloud  ×  Systems
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚡ I like turning ideas into working projects — from experimenting with models to building APIs and deploying applications.
 
-Interested in:
-    → Machine Learning & Deep Learning
-    → LLM Applications & RAG
-    → Generative AI
-    → Cloud & Distributed Systems
-    → Digital Design & Hardware
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌱 Always learning something new, usually something I didn't plan to learn.
 
-Current mindset:
-    Learn → Build → Break → Debug → Understand → Repeat
-````
+#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;🌍 Fun fact: I want to visit every country on this planet.
 
-I'm a **Computer Science graduate specialized in Artificial Intelligence**.
+<br />
 
-My main interest is building **practical AI systems** — not just training models, but understanding what happens before and after the model:
+<hr />
 
-**data → model → application → API → infrastructure → deployment**
+<br />
 
-Lately, I've also been exploring the other side of the stack through **digital logic, Verilog/SystemVerilog and hardware design**.
+## 📡 Tech Stack:
 
-Because understanding what happens underneath the software is just as interesting.
+<br />
 
----
+<p align="center">
 
-# `02 // THE STACK`
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript&theme=dark" />
 
-<div align="center">
+<br />
 
-### 🤖 ARTIFICIAL INTELLIGENCE
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,mui&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
+<br />
 
-`Machine Learning` · `Deep Learning` · `LLMs` · `RAG`
-`Generative AI` · `Computer Vision` · `NLP`
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,flask,pytorch,tensorflow&theme=dark" />
 
-<br/>
+<br />
 
-### 💻 SOFTWARE
+<img src="https://skillicons.dev/icons?i=gcp,docker,kubernetes,vercel,git,github&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=typescript,javascript,react,nextjs,nodejs,flask,tailwind" />
+<br />
 
-`Next.js` · `React` · `TypeScript` · `JavaScript`
-`Python` · `Flask` · `REST APIs`
+<img src="https://skillicons.dev/icons?i=mongodb,postgresql,firebase&theme=dark" />
 
-<br/>
+</p>
 
-### ☁️ CLOUD & INFRASTRUCTURE
+<br />
 
-<img src="https://skillicons.dev/icons?i=gcp,docker,kubernetes,git,github,vercel" />
+<p align="center">
 
-`Google Cloud` · `Cloud Run` · `Kubernetes`
-`Docker` · `Networking` · `Deployment`
+<b>AI / ML:</b> Machine Learning · Deep Learning · LLMs · RAG · Generative AI · Computer Vision
 
-<br/>
+<br /><br />
 
-### ⚙️ HARDWARE / SYSTEMS
+<b>Hardware:</b> Verilog · SystemVerilog · RTL · Digital Logic · Testbenches
 
-<img src="https://skillicons.dev/icons?i=verilog" />
+</p>
 
-`Verilog` · `SystemVerilog` · `RTL`
-`Digital Logic` · `FIFO` · `Testbenches`
+<br />
 
-</div>
+<hr />
 
----
+<br />
 
-# `03 // SELECTED WORK`
+## 🚀 Some Things I've Built:
 
-<table>
-<tr>
+<br />
 
-<td width="50%" valign="top">
+<p align="center">
 
-## 🤖 Membot
+### 🤖 Membot
 
-**AI Conversational Assistant**
+AI conversational assistant developed during my AI internship, exploring RAG, LLM applications, deployment and testing.
 
-An AI application developed during my AI internship, exploring practical LLM application development and retrieval-based systems.
+<br />
 
-**Focus**
+### 🖐️ Fingerprint Quality Detector
 
-`RAG` `LLMs` `Python` `AI Applications`
+Computer vision project for fingerprint quality classification using traditional machine learning and CNN-based approaches.
 
-</td>
+<br />
 
-<td width="50%" valign="top">
+### 🛒 E-Commerce Frontend
 
-## 🛒 E-Commerce Frontend
+Modern e-commerce frontend built with Next.js, TypeScript, Tailwind CSS and Redux Toolkit.
 
-**Modern Web Application**
-
-A full e-commerce frontend focused on component architecture, state management and responsive UI.
-
-**Built with**
-
-`Next.js` `TypeScript` `Tailwind` `Redux Toolkit`
+<br />
 
 <a href="https://github.com/0xfatima/ecom-frontend">
-→ View Repository
+  <img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-</td>
+<br /><br />
 
-</tr>
+### ⚙️ Digital Design & Hardware
 
-<tr>
+Currently exploring Verilog/SystemVerilog, RTL design, digital logic, FIFOs, counters, shift registers and testbench development.
 
-<td width="50%" valign="top">
+</p>
 
-## 🖐️ Fingerprint Quality Detector
+<br />
 
-**Computer Vision / ML**
+<hr />
 
-Classification system for identifying fingerprint image quality.
+<br />
 
-Experimented with traditional ML and CNN approaches, preprocessing, balancing and augmentation.
+## ⚡ Some Analysis:
 
-**Stack**
+<br />
 
-`Python` `SVM` `TensorFlow` `CNN`
+<p align="center">
 
-</td>
+  <a href="https://github.com/0xfatima/">
 
-<td width="50%" valign="top">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=0xfatima&count_private=true&show_icons=true&theme=react&hide_border=true" />
 
-## ⚙️ RTL / Digital Design
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xfatima&layout=compact&langs_count=8&theme=react&hide_border=true" />
 
-**Hardware Exploration**
+  </a>
 
-A growing collection of digital design experiments and HDL implementations.
+</p>
 
-**Exploring**
+<p align="center">
 
-`Verilog` `SystemVerilog` `RTL`
-`FIFO` `Counters` `Shift Registers` `Testbenches`
+  <img src="https://streak-stats.demolab.com/?user=0xfatima&theme=react&hide_border=true" />
 
-</td>
+</p>
 
-</tr>
-</table>
+<br />
 
----
+<hr />
 
-# `04 // CURRENTLY EXPLORING`
+<br />
 
-```text
-                       ┌───────────────────────┐
-                       │     ARTIFICIAL AI     │
-                       │                       │
-                       │  LLMs • RAG • Agents  │
-                       └───────────┬───────────┘
-                                   │
-                                   ▼
-              ┌────────────────────────────────────┐
-              │            AI SYSTEMS               │
-              │                                    │
-              │   Build → Deploy → Monitor → Scale │
-              └───────────────┬────────────────────┘
-                              │
-                 ┌────────────┴────────────┐
-                 ▼                         ▼
-       ┌──────────────────┐      ┌──────────────────┐
-       │   CLOUD / DEVOPS │      │  HARDWARE / RTL  │
-       │                  │      │                  │
-       │ GCP • Docker     │      │ Verilog • SV     │
-       │ Kubernetes       │      │ Digital Logic   │
-       └──────────────────┘      └──────────────────┘
-```
+## 🌱 What I Like Outside Tech:
 
-I'm particularly interested in **what happens when an AI prototype becomes a real system**.
+<p align="center">
 
-That means going beyond:
+🎬 Movies &nbsp;&nbsp; ✈️ Travel &nbsp;&nbsp; 🔬 Technology Rabbit Holes &nbsp;&nbsp; 📚 Learning
 
-`model.ipynb`
+<br /><br />
 
-towards:
+🌍 <b>Future goal: visit every country on Earth.</b>
 
-`model → API → container → cloud → production`
+</p>
 
-while also learning more about the hardware underneath it.
+<br />
 
----
+<hr />
 
-# `05 // ENGINEERING PHILOSOPHY`
+<br />
 
-> **A model that works in a notebook is only the beginning.**
+## 🤝 Connect With Me:
 
-I like understanding systems from multiple layers.
+<br />
 
-```text
-                    ┌───────────────┐
-                    │   PRODUCT     │
-                    └───────┬───────┘
-                            │
-                    ┌───────▼───────┐
-                    │  APPLICATION   │
-                    └───────┬───────┘
-                            │
-                    ┌───────▼───────┐
-                    │    AI / ML    │
-                    └───────┬───────┘
-                            │
-                    ┌───────▼───────┐
-                    │   SOFTWARE    │
-                    └───────┬───────┘
-                            │
-                    ┌───────▼───────┐
-                    │  CLOUD / INFRA│
-                    └───────┬───────┘
-                            │
-                    ┌───────▼───────┐
-                    │    SYSTEMS    │
-                    └───────────────┘
-```
-
-The goal isn't to know everything.
-
-It's to understand **enough of each layer to build better things.**
-
----
-
-# `06 // GITHUB`
-
-<div align="center">
-
-<a href="https://github.com/0xfatima">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=0xfatima&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7C3AED&text_color=C9D1D9" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xfatima&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" />
-
-</a>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=0xfatima&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
-
-</div>
-
----
-
-# `07 // BEYOND CODE`
-
-I don't spend all my time staring at terminals.
-
-### 🎬 Movies
-
-### ✈️ Travel & travel vlogs
-
-### 🔬 Random technology rabbit holes
-
-### 📚 Learning things I didn't plan to learn
-
-And one day:
-
-```text
-TODO:
-    Visit every country on Earth 🌍
-```
-
----
-
-# `08 // LET'S CONNECT`
-
-<div align="center">
+<p align="center">
 
 <a href="mailto:fatima37081@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-fatima37081%40gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white"/>
 </a>
+
+&nbsp;&nbsp;
 
 <a href="https://github.com/0xfatima">
-<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-0xfatima-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
-</div>
+</p>
 
-<br/>
+<br />
 
-<div align="center">
+<hr />
 
-### `Build things. Break things. Understand things.`
+<br />
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:312e81,100:0f172a&height=120&section=footer" />
-
-</div>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=4000&pause=1000&color=F7942B&center=true&vCenter=true&width=500&lines=Thanks+for+visiting!+%F0%9F%91%8B;Keep+building+%F0%9F%9A%80;Keep+learning+%F0%9F%A7%A0" />
+</p>
